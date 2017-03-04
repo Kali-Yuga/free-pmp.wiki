@@ -12,7 +12,7 @@ PMP Menu OVERVIEW:
     - Remove Software     
     - Search & Install         
     - Program Problem Detected Fix    
-**2) System Monitor **   
+**2) System Monitor**   
     - Partition Info    
     - USB Devices    
     - PCI / Graphics Card Info    
