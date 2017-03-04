@@ -42,10 +42,10 @@ PMP Menu OVERVIEW:
     - Remove Driver Utilities    
     - Help    
     - About    
-**6) Select Nvidia Prime**     
+**6) Select Nvidia Prime**       
     - Select Nvidia GPU    
     - Select Intel GPU    
-    - Currently running    
+    - Currently running      
 **7) Tools & Extras**   
     ![](http://www0.xup.in/exec/ximg.php?fid=86807225)    
 
