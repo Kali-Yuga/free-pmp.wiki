@@ -1,11 +1,9 @@
 # Welcome to the Personal Maintain Program wiki!
 
-PMP Menu OVERVIEW:
-
+PMP Menu OVERVIEW:    
 ![](http://www0.xup.in/exec/ximg.php?fid=17581447)    
 
-**1) Computer Maintenance** 
-
+**1) Computer Maintenance**   
     ![](http://www0.xup.in/exec/ximg.php?fid=13611198)  
   
     - Update    
@@ -17,8 +15,7 @@ PMP Menu OVERVIEW:
     - Remove Software     
     - Search & Install         
     - Program Problem Detected Fix    
-**2) System Monitor** 
-
+**2) System Monitor**    
     ![](http://www0.xup.in/exec/ximg.php?fid=98768736) 
      
     - Partition Info    
@@ -32,8 +29,7 @@ PMP Menu OVERVIEW:
     - Kernel Info    
 **3) Kill Wine**    
 **4) Software Center**   
-**5) Install a Wifi USB Stick** 
-
+**5) Install a Wifi USB Stick**    
     ![](http://www0.xup.in/exec/ximg.php?fid=11248644)   
    
     - Quick WiFi Installer    
@@ -51,7 +47,6 @@ PMP Menu OVERVIEW:
     - Select Intel GPU    
     - Currently running    
 **7) Tools & Extras**   
-
     ![](http://www0.xup.in/exec/ximg.php?fid=86807225)    
 
     - Md5Sum Check    
