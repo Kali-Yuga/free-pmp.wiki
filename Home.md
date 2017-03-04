@@ -23,7 +23,7 @@ PMP Menu OVERVIEW:
     - Network Info    
     - Kernel Info    
 **3) Kill Wine**    
-**4) Software Center **   
+**4) Software Center**   
 **5) Install a Wifi USB Stick**    
     - Quick WiFi Installer    
     - Install Driver Utilities    
