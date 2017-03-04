@@ -2,8 +2,8 @@ Welcome to the Personal Maintain Program wiki!
 
 PMP Menu OVERVIEW:
 
-1) Computer Maintenance    
-    - Update    
+1) Computer Maintenance       
+        - Update    
     - Auto-Remove    
     - Clean    
     - Update Boot-Loader    
