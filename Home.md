@@ -2,7 +2,7 @@
 
 PMP Menu OVERVIEW:
 
-![PMP](http://www0.xup.in/exec/ximg.php?fid=17581447) 
+![PMP](http://imgur.com/a/PKlwJ) 
 
 **1) Computer Maintenance**       
         - Update    
