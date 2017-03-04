@@ -2,7 +2,7 @@
 
 PMP Menu OVERVIEW:
 
-![PMP](http://imgur.com/a/PKlwJ) 
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/PKlwJ"><a href="//imgur.com/PKlwJ">PMP v.0.0.7 by Kali_Yuga</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 **1) Computer Maintenance**       
         - Update    
