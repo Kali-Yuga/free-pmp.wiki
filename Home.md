@@ -1,8 +1,8 @@
-Welcome to the Personal Maintain Program wiki!
+# Welcome to the Personal Maintain Program wiki!
 
 PMP Menu OVERVIEW:
 
-1) Computer Maintenance       
+**1) Computer Maintenance**       
         - Update    
     - Auto-Remove    
     - Clean    
@@ -12,7 +12,7 @@ PMP Menu OVERVIEW:
     - Remove Software     
     - Search & Install         
     - Program Problem Detected Fix    
-2) System Monitor    
+**2) System Monitor **   
     - Partition Info    
     - USB Devices    
     - PCI / Graphics Card Info    
@@ -22,9 +22,9 @@ PMP Menu OVERVIEW:
     - CPU Info     
     - Network Info    
     - Kernel Info    
-3) Kill Wine    
-4) Software Center    
-5) Install a Wifi USB Stick    
+**3) Kill Wine**    
+**4) Software Center **   
+**5) Install a Wifi USB Stick**    
     - Quick WiFi Installer    
     - Install Driver Utilities    
     - Install Wifi Driver    
@@ -35,16 +35,16 @@ PMP Menu OVERVIEW:
     - Remove Driver Utilities    
     - Help    
     - About    
-6) Select Nvidia Prime    
+**6) Select Nvidia Prime**    
     - Select Nvidia GPU    
     - Select Intel GPU    
     - Currently running    
-7) Tools & Extras    
+**7) Tools & Extras**    
     - Md5Sum Check    
     - DVD2Iso    
     - HOUSENKA    
     - Calculator    
     - Time & Date    
-8) Shut Down    
-9) About    
-10) Exit    
+**8) Shut Down**    
+**9) About**    
+**10) Exit**    
