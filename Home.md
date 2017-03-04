@@ -1,16 +1,16 @@
 Welcome to the Personal Maintain Program wiki!
 
-PMP Menu OVERVIEW:/n
+PMP Menu OVERVIEW:
 
-1) Computer Maintenance
-    - Update
-    - Auto-Remove
-    - Clean
-    - Update Boot-Loader
-    - Kernel Remover
-    - Install Software
-    - Remove Software
-    - Search & Install Software
+1) Computer Maintenance    
+    - Update    
+    - Auto-Remove    
+    - Clean    
+    - Update Boot-Loader    
+    - Kernel Remover     
+    - Install Software    
+    - Remove Software    
+    - Search & Install     
     - Program Problem Detected Fix
 2) System Monitor
     - Partition Info
