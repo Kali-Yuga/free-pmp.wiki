@@ -2,7 +2,6 @@
 
 PMP Menu OVERVIEW:    
 ![](http://www0.xup.in/exec/ximg.php?fid=17581447)    
-
 **1) Computer Maintenance**   
     ![](http://www0.xup.in/exec/ximg.php?fid=13611198)  
   
@@ -60,5 +59,3 @@ PMP Menu OVERVIEW:
 **8) Shut Down**    
 **9) About**    
 **10) Exit**   
-
-pls like
