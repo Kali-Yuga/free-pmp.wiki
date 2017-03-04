@@ -43,7 +43,8 @@ PMP Menu OVERVIEW:
     - Help    
     - About   
    
-**6) Select Nvidia Prime**       
+**6) Select Nvidia Prime**
+       
     - Select Nvidia GPU    
     - Select Intel GPU    
     - Currently running  
