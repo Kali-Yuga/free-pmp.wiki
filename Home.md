@@ -2,7 +2,7 @@
 
 PMP Menu OVERVIEW:
 
-http://www0.xup.in/exec/ximg.php?fid=17581447    
+![](http://www0.xup.in/exec/ximg.php?fid=17581447)  
 
 **1) Computer Maintenance**       
         - Update    
@@ -49,4 +49,4 @@ http://www0.xup.in/exec/ximg.php?fid=17581447
     - Time & Date    
 **8) Shut Down**    
 **9) About**    
-**10) Exit**    
+**10) Exit**   
