@@ -41,7 +41,8 @@ PMP Menu OVERVIEW:
     - Remove Wifi Driver    
     - Remove Driver Utilities    
     - Help    
-    - About    
+    - About   
+   
 **6) Select Nvidia Prime**       
     - Select Nvidia GPU    
     - Select Intel GPU    
