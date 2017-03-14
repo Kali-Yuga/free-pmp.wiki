@@ -48,12 +48,13 @@ PMP Menu OVERVIEW:
     - Select Intel GPU    
     - Currently running  
     
-**7) Tools & Extras**   
+**7) Extras**   
     ![](http://www0.xup.in/exec/ximg.php?fid=86807225)    
 
     - Md5Sum Check    
     - DVD2Iso    
-    - HOUSENKA    
+    - Games
+    - Music Player
     - Calculator    
     - Time & Date    
 **8) Shut Down**    
