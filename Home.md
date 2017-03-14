@@ -17,7 +17,7 @@ PMP Menu OVERVIEW:
 **2) System Monitor**    
     ![](http://www0.xup.in/exec/ximg.php?fid=98768736) 
      
-    - Partition Info    
+    - Disk Space   
     - USB Devices    
     - PCI / Graphics Card Info    
     - RAM Info    
