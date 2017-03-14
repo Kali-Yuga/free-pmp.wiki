@@ -1,7 +1,7 @@
 # Welcome to the Personal Maintain Program wiki!
 
 PMP Menu OVERVIEW:    
-![](http://www0.xup.in/exec/ximg.php?fid=17581447)    
+![](http://www0.xup.in/exec/ximg.php?fid=68952797)    
 **1) Computer Maintenance**   
     ![](http://www0.xup.in/exec/ximg.php?fid=13611198)  
   
